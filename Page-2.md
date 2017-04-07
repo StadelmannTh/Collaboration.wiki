@@ -1,2 +1,2 @@
 Content
-[my internal link|Home]] 
+[[my internal link|Home]]
